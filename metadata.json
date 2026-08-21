@@ -1,0 +1,6 @@
+{
+  "name": "Penalty Shootout",
+  "description": "An interactive 3D-style penalty shootout football game featuring realistic ball physics, dynamic goalkeeper AI, custom teams, and tournament shootouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
